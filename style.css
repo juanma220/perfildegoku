@@ -1,0 +1,259 @@
+
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  margin: 0;
+  background-color: #ff7b00;
+  color: #bb0000;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+ 
+/* Barra superior */
+.topbar {
+  padding: 12px 25px;
+  border-bottom: 1px solid #262626;
+}
+ 
+.ig-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+ 
+/* Contenedor principal */
+.contenedor {
+  max-width: 900px;
+  margin: 40px auto 0;
+  padding: 0 25px;
+}
+ 
+/* Encabezado de perfil */
+.profile-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 25px;
+}
+ 
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #363636;
+  flex-shrink: 0;
+}
+ 
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+ 
+.username {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+ 
+.stats {
+  display: flex;
+  gap: 25px;
+  font-size: 15px;
+}
+ 
+.stats strong {
+  font-weight: 700;
+}
+ 
+.edit-btn {
+  background-color: #000a8f;
+  color: #ff7b00;
+  border: 1px solid #363636;
+  border-radius: 8px;
+  padding: 6px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  transition: background-color 0.3s ease;
+}
+ 
+.edit-btn:hover {
+  background-color: #2a2a2a;
+}
+ 
+.bio {
+  font-size: 14px;
+  margin: 0;
+  color: #ffffff;
+  min-height: 18px;
+}
+ 
+/* Sección de historias */
+.stories {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px 0 20px;
+  scrollbar-width: none;
+}
+ 
+.stories::-webkit-scrollbar {
+  display: none;
+}
+ 
+.story-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+ 
+.story-circle {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(45deg, #feda75, #d62976, #962fbf, #4f5bd5);
+  padding: 2px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+ 
+.story-circle:hover {
+  transform: scale(1.05);
+}
+ 
+.story-circle img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #000000;
+}
+ 
+.story-circle.add {
+  background: #1a1a1a;
+  border: 1px solid #363636;
+}
+ 
+.plus {
+  font-size: 24px;
+  font-weight: 300;
+  color: #ffffff;
+}
+ 
+.story-label {
+  font-size: 12px;
+  color: #002769;
+}
+ 
+/* Separador */
+.divider {
+  border: none;
+  border-top: 1px solid #262626;
+  margin: 10px 0 30px;
+}
+ 
+/* Sección sin publicaciones */
+.posts-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+ 
+.camera-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #002792;
+  color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+ 
+.no-posts {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+ 
+
+ 
+/* ===== RESPONSIVE: CELULAR ===== */
+@media (max-width: 480px) {
+  .topbar {
+    padding: 10px 15px;
+  }
+ 
+  .profile-container {
+    margin-top: 20px;
+    padding: 0 12px;
+  }
+ 
+  .profile-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+ 
+  .avatar {
+    width: 90px;
+    height: 90px;
+  }
+ 
+  .profile-info {
+    align-items: center;
+    width: 100%;
+  }
+ 
+  .username {
+    font-size: 18px;
+  }
+ 
+  .stats {
+    gap: 18px;
+    font-size: 14px;
+  }
+ 
+  .edit-btn {
+    width: 100%;
+  }
+ 
+  .bio {
+    text-align: center;
+  }
+ 
+  .stories {
+    justify-content: flex-start;
+    gap: 14px;
+  }
+ 
+  .story-circle {
+    width: 56px;
+    height: 56px;
+  }
+ 
+  .camera-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+  }
+ 
+  .no-posts {
+    font-size: 16px;
+    text-align: center;
+    padding: 0 10px;
+  }
+}
+ 
